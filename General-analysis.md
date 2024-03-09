@@ -31,6 +31,9 @@ The [MSX2](https://es.wikipedia.org/wiki/MSX) was a standardized 8bit home micro
 # History of the game
 Vampire Killer was developed and published by Konami in 1986. The art was designed by Akihiko Nagata and the music was composed by Kinuyo Yamashita.
 The company was founded in 1969 as a jukebox rental and repair business but later transitioned to the arcade and video game industry in the late 1970s.
+
+![Konami_4th_logo_1 svg](https://github.com/getaudio2/Vampire-Killer-Project/assets/71824726/9306c157-899b-481b-8d00-917a4cc1b85a)
+
 The game was designed as a side-scrolling action-adventure game, which features platforming elements, combat and exploration.
 The original version came out under the name of “Castlevania”, released just a month before. 
 This version has ports for the Nintendo Entertainment System (NES), Famicom Disk System, Arcade, Commodore Amiga, PC, cell phone and Wii. 
