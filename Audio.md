@@ -4,4 +4,16 @@ Game Music
 Game SFX
 
 # Game Music
+
+| Level | Music | Screenshot |
+| --- | --- | --- |
+| Pre-stage 1 | Prologue | image |
+| Stage 1 | Vampire Killer | image |
+| Stage 2 | Starker | image |
+| Stage 3 | Wicked Child | image |
+| Stage 4 | Walking on the Edge | image |
+| Stage 5 | Heart of Fire | image |
+| Stage 6 | Out of Time | image |
+| Stage 7 | Nothing to Lose | image |
+
 # Game Sound Effects
