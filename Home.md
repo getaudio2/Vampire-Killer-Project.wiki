@@ -1,1 +1,2 @@
-Welcome to the Vampire-Killer-Project wiki!
+# Vampire Killer Project
+# Game description
