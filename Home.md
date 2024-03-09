@@ -6,9 +6,13 @@ The player controls the character Simon Belmont, a vampire hunter. The player mu
 
 # Team members
 Paul Maigua
+
  + getaudio2
+
 Montse Medina
+
  + montse4
+
 # Sections index
 1. General analysis
 2. Design
