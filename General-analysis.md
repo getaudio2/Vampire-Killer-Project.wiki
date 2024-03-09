@@ -5,6 +5,7 @@
 ![GhostNGoblins](https://github.com/getaudio2/Vampire-Killer-Project/assets/71824726/32d2590d-3e3e-44d6-8a2d-5723ccc6a972)
 # Technical profile
 The [MSX2](https://es.wikipedia.org/wiki/MSX) was a standardized 8bit home microcomputer that was popular primarily in Japan and some European countries during the 1980s and early 1990s.
+
 ![375px-MSX-Hit_Bit_HB-75P](https://github.com/getaudio2/Vampire-Killer-Project/assets/71824726/ad9f9f27-3cb4-4f05-81ac-994f3804cdd6)
 
 + **CPU:** Central Processor Zilog Z80 running at 3,58MHz.
