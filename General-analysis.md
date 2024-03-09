@@ -8,7 +8,9 @@ The [MSX2](https://es.wikipedia.org/wiki/MSX) was a standardized 8bit home micro
 
 ![375px-MSX-Hit_Bit_HB-75P](https://github.com/getaudio2/Vampire-Killer-Project/assets/71824726/ad9f9f27-3cb4-4f05-81ac-994f3804cdd6)
 
-+ **CPU:** Central Processor Zilog Z80 running at 3,58MHz.
++ **CPU:** Central Processor [Zilog Z80](https://es.wikipedia.org/wiki/Zilog_Z80) running at 3,58MHz.
+
+![Z84C0010FEC_LQFP](https://github.com/getaudio2/Vampire-Killer-Project/assets/71824726/c0271c93-3981-4931-b5b7-31462011d9cd)
 
 + **Memory:** It typically had 64KB or 128KB of RAM. They also had ROM (Read-Only Memory) containing the BIOS (Basic Input/Output System) and MSX-BASIC programming language.
 
