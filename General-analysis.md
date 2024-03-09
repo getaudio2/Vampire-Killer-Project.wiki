@@ -1,7 +1,8 @@
 # Genre
 [Vampire Killer](https://es.wikipedia.org/wiki/Vampire_Killer), originally Akumajou Dracula in Japan, is a medieval [action-adventure](https://en.wikipedia.org/wiki/Action-adventure_game) [platform](https://en.wikipedia.org/wiki/Platformer) game, which combines exploration and combat in the same gameplay. This requires the player to explore the levels and pick the items to upgrade and kill the enemies easier within a side-scrolling 2D environment.
 # Similar games
-Ghost ‘n Goblins (1985) was developed by Capcom for the Arcade and NES. The player controls a knight named Sir Arthur as he battles through various levels filled with undead enemies and other creatures. Everytime a monster touches the player they lose the armor, leaving the character “exposed” to enemy attacks. Similarly to Vampire Killer, the player can collect new weapons, items and armor to advance. This game is usually known for its challenging difficulty.
+[Ghost ‘n Goblins](https://es.wikipedia.org/wiki/Ghosts_%27n_Goblins) (1985) was developed by [Capcom](https://es.wikipedia.org/wiki/Capcom) for the Arcade and NES. The player controls a knight named Sir Arthur as he battles through various levels filled with undead enemies and other creatures. Everytime a monster touches the player they lose the armor, leaving the character “exposed” to enemy attacks. Similarly to Vampire Killer, the player can collect new weapons, items and armor to advance. This game is usually known for its challenging difficulty.
+![GhostNGoblins](https://github.com/getaudio2/Vampire-Killer-Project/assets/71824726/32d2590d-3e3e-44d6-8a2d-5723ccc6a972)
 # Technical profile
 The MSX2 was a standardized 8bit home microcomputer that was popular primarily in Japan and some European countries during the 1980s and early 1990s.
 ·CPU: Central Processor Zilog Z80 running at 3,58MHz.
