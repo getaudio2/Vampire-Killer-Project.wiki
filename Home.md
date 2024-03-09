@@ -14,8 +14,12 @@ Montse Medina
  + montse4
 
 # Sections index
-1. General analysis
-2. Design
-3. UI
-4. Audio
-5. Art
+1.[General analysis](https://github.com/getaudio2/Vampire-Killer-Project/wiki/General-analysis)
+
+2.[Design](https://github.com/getaudio2/Vampire-Killer-Project/wiki/Design)
+
+3.[UI](https://github.com/getaudio2/Vampire-Killer-Project/wiki/UI)
+
+4.[Audio](https://github.com/getaudio2/Vampire-Killer-Project/wiki/Audio)
+
+5.[Art](https://github.com/getaudio2/Vampire-Killer-Project/wiki/Art)
