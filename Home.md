@@ -7,11 +7,11 @@ The player controls the character Simon Belmont, a vampire hunter. The player mu
 # Team members
 Paul Maigua
 
- + getaudio2
+ + [getaudio2](https://github.com/getaudio2)
 
 Montse Medina
 
- + montse4
+ + [montse4](https://github.com/montse4)
 
 # Sections index
 1.[General analysis](https://github.com/getaudio2/Vampire-Killer-Project/wiki/General-analysis)
