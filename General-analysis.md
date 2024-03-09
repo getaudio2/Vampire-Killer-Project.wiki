@@ -12,13 +12,15 @@ The [MSX2](https://es.wikipedia.org/wiki/MSX) was a standardized 8bit home micro
 
 ![Z84C0010FEC_LQFP](https://github.com/getaudio2/Vampire-Killer-Project/assets/71824726/c0271c93-3981-4931-b5b7-31462011d9cd)
 
++ **Storage:** ROM cartridge. Although MSX2 models also had the capability to load software from floppy disks, cartridge-based games were more common due to their lightweight and easier access to the games.
+
+![71ac5076](https://github.com/getaudio2/Vampire-Killer-Project/assets/71824726/a9380be6-040a-4842-b613-6f3c34e17e49)
+
 + **Memory:** It typically had 64KB or 128KB of RAM. They also had ROM (Read-Only Memory) containing the BIOS (Basic Input/Output System) and MSX-BASIC programming language.
 
 + **Video processing**: Yamaha V9938 (MSX-Video). This Video Display Processor chip offered enhanced graphic capabilities compared to the TMS9918 (used in MSX), including higher resolutions (512x212 pixels) and more colors. It often had around 16KB to 128KB of VRAM, which was used to store screen data and sprite patterns.
 
 + **Sound:** Sound Chip Yamaha YM2149.
-
-+ **Storage:** ROM cartridge. Although MSX2 models also had the capability to load software from floppy disks, cartridge-based games were more common due to their lightweight and easier access to the games.
 
 + **Resolution:** 512x212 with 16 colors (8:7) and 256x212 with 256 colors (4:3), both in High-Resolution Mode.
 
