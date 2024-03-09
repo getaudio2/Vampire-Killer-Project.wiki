@@ -1,5 +1,5 @@
 # Genre
-Vampire Killer, originally Akumajou Dracula in Japan, is a medieval action-adventure platform game, which combines exploration and combat in the same gameplay. This requires the player to explore the levels and pick the items to upgrade and kill the enemies easier within a side-scrolling 2D environment.
+[Vampire Killer](https://es.wikipedia.org/wiki/Vampire_Killer), originally Akumajou Dracula in Japan, is a medieval [action-adventure](https://en.wikipedia.org/wiki/Action-adventure_game) [platform](https://en.wikipedia.org/wiki/Platformer) game, which combines exploration and combat in the same gameplay. This requires the player to explore the levels and pick the items to upgrade and kill the enemies easier within a side-scrolling 2D environment.
 # Similar games
 Ghost ‘n Goblins (1985) was developed by Capcom for the Arcade and NES. The player controls a knight named Sir Arthur as he battles through various levels filled with undead enemies and other creatures. Everytime a monster touches the player they lose the armor, leaving the character “exposed” to enemy attacks. Similarly to Vampire Killer, the player can collect new weapons, items and armor to advance. This game is usually known for its challenging difficulty.
 # Technical profile
