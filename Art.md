@@ -22,6 +22,9 @@ Despite the technological limitations of the time, the game incorporates small a
 
 Next, in the following links, you will find the sprites for the environments, items, the main character, and enemies. These visual resources offer a detailed look at the game's design, allowing you to delve into the creativity and artistic craftsmanship behind each element. 
 
+Items and Characters Link [1](https://github.com/getaudio2/Vampire-Killer-Project/tree/72c7c3d9c1f0d9303c808e750654d769fa212d9b/Sprites%206/Item)
+[2](https://github.com/getaudio2/Vampire-Killer-Project/tree/72c7c3d9c1f0d9303c808e750654d769fa212d9b/Sprites%206/Simon)
+
 Stage 1 [Link](https://github.com/getaudio2/Vampire-Killer-Project/tree/72c7c3d9c1f0d9303c808e750654d769fa212d9b/Sprites%206/Stage%201)
 
 Stage 2 [Link](https://github.com/getaudio2/Vampire-Killer-Project/tree/72c7c3d9c1f0d9303c808e750654d769fa212d9b/Sprites%206/Stage%202)
