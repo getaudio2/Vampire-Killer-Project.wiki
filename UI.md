@@ -16,7 +16,8 @@ In scenario 0, the player is introduced along with the score, items, life (both 
 
 (Stage 0 )
 
-![Msx2_vampire_killers_level16_P1](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/641e4c3a-c308-49d0-a55e-5835ab44b986)
+![Msx2_vampire_killers_level16_P1](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/b3c3dea7-2dd2-4e4a-b04d-c7de0c13d070)
+
 (Stage 16 )
 
 Game Complete
@@ -24,22 +25,22 @@ Game Complete
 At the end of the game, after completing the stage where we defeat the final boss, the screen turns black, and the credits start rolling, featuring the entire staff who worked on the video game, concluding with a note of appreciation.
 
 
-![Msx2_vampire_killers_endstory](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/e334ca26-8cfb-4c25-829c-351cea057d72)
+![Msx2_vampire_killers_endstory](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/00e33fa8-b372-414e-884a-3194bd2bbe70)
 
-![Captura de pantalla 2024-03-10 111841](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/820f0675-d43b-4492-addb-bd0680babdee)
+![Captura de pantalla 2024-03-10 111841](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/5cc8625c-55f8-47ad-a6d0-cf25f47989f0)
+
 
 Game Over
 
 In the event that the two given lives are lost, a full-screen display with the words "Game Over" appears.
 
-![Captura de pantalla 2024-03-10 131312](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/48f0ad11-7fea-4a6f-b7f4-7727e2b82ad7)
-
+![Msx2_vampire_killers_gameover](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/ab18cc99-03a4-4b7c-ad71-329b1b4dd111)
 
 ***
 
 HUD ANALYSIS
 
-![vampire killer_page-0001](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/caecd3d4-6e6f-42a7-96cd-f0b0330e7de5)
+![vampire killer_page-0001](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/0d98430c-eae6-4d50-9758-b5abe989b468)
 
 At the top of the screen, there are yellow rectangles displaying crucial information for the player. On the left, the current player score is visible. In the center, the scene housing the character is presented. To the right, a heart is displayed, representing the lives accumulated by the player throughout the game. Finally, at the far right, the letter "P" indicates the two additional lives the player possesses in case of losing one life. This interface design provides clear and concise details about the progress and available lives during the game.
 
