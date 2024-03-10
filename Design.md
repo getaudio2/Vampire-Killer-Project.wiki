@@ -25,3 +25,14 @@ Events and actions form the backbone of the game's narrative progression. Events
 # **Controls**
 
 
+| Movement  | Second Header |
+| ------------- | ------------- |
+| Right  | Right arrow  |
+| Left  | Left arrow  |
+| Jump  | Up arrow |
+| Down  | Down arrow   |
+| Attack  | Space  |
+| Go down the stairs  | Down arrow + left or right arrow  |
+| Climb stairs  | Up arrow + left or right arrow |
+
+
