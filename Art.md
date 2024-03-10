@@ -20,13 +20,39 @@ Despite the technological limitations of the time, the game incorporates small a
 ***
 ## **Sprites**
 
+Stage 1 Link
 
+Stage 2 Link
+
+Stage 3 Link
+
+Stage 4 Link
+
+Stage 5 Link
+
+Stage 6 Link
+
+Stage 7 Link
 
 ***
 
-##  ** Level Art**
+
+## **Level Art**
+
+
+Level 0
+
+In level 0, the character finds themselves in an outdoor environment where dark green tones dominate, representing the forest and trees in the background. The ground is distinguished by a black color, while just above it, we discern the earth with a brownish-yellow hue and grass in green. Behind the character, details like braziers and statues can be seen, and at the end of the level, we encounter the castle door.
+
 
 Level 1
+
+In level 1, we encounter light colors such as white, yellow, and gray for the background. On the other hand, the stairs are outlined in black, and objects are accentuated with different colors, like blue for chests and a more yellowish tone for keys. In this level, ghosts are the enemies and are distinguished by the color pink. We also see that the stairs are arranged in a zigzag pattern, either going up or down.
+
+
+Level 18
+
+In the final boss encounter, we encounter a theme that is markedly different from the preceding levels, both in color usage and block arrangement. The colors shift to reds and blacks, creating a darker and more dramatic ambiance. In the background, an image of Dracula stands out, capturing the player's attention and guiding it towards him before redirecting it back to the main character. The final boss is larger than the previous enemies and incorporates predominantly black and red hues.
 
 
 
