@@ -6,6 +6,19 @@ Throughout the game, players confront formidable bosses, requiring strategic pro
 
 # **Analysis of each level**
 
+## Items
+
+| **Item**                  | **Description**                                                                                          | **Damage/Impact**       |
+|---------------------------|----------------------------------------------------------------------------------------------------------|-------------------------|
+| Crosses                   | Small religious symbols that, when used, temporarily halt enemies in their tracks or disrupt their patterns. | Variable              |
+| Holy Water Flasks         | Glass flasks filled with holy water that, when thrown, create a damaging area upon impact, affecting enemies. | Moderate damage        |
+| Axes                      | Throwing axes that follow a curved trajectory, inflicting damage to enemies in their path.                | Moderate damage        |
+| Pocket Watch              | A timepiece with mystical properties that, when activated, temporarily slows down or stops enemies in their tracks. | Temporary effect       |
+| Whip Upgrade              | Ancient power-up enhancing the player's whip, granting it increased strength and range.                   | Significant increase   |
+| Heart                     | A symbolic representation of life essence, collecting hearts may grant extra lives or contribute to the player's score. | Variable              |
+| Money/Relics              | Collectible treasures or artifacts that can contribute to the player's score or unfold elements of the game's narrative. | Variable              |
+
+
 
 ## Stage 1
 
