@@ -1,6 +1,6 @@
 
 
-# **Game Workflkow**
+# **Game Workflow**
 
 * Start
 
@@ -40,7 +40,7 @@ In the event that the two given lives are lost, a full-screen display with the w
 
 ***
 
-# **HUD ANALYSIS**
+# **Hud Analysis**
 
 ![vampire killer_page-0001 (1)](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/36748d29-a2d5-46a2-b55a-0937320b55a2)
 
