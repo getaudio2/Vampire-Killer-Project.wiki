@@ -25,7 +25,7 @@ Events and actions form the backbone of the game's narrative progression. Events
 # **Controls**
 
 
-| Movement  | Second Header |
+| Movement  | Key |
 | ------------- | ------------- |
 | Right  | Right arrow  |
 | Left  | Left arrow  |
