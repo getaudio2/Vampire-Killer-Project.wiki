@@ -1,4 +1,4 @@
-**# Mood Analysis and Concep Art**
+# **Mood Analysis and Concep Art**
 
 The art of "Vampire Killer" for MSX in 1986 captures the nostalgic essence of 8-bit games. The characters and enemies, with their simple yet detailed graphics, immerse the player in a dark and gothic atmosphere that perfectly aligns with the vampire-hunting theme. The game interface is easy to understand, with life and score bars conveniently placed without obstructing the real game action.
 
@@ -9,9 +9,7 @@ Despite the technological limitations of the time, the game incorporates small a
 
 ## Covers
 
+![cover2](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/b1bbb4d7-e480-462e-9680-70aac59dd2cf)
 
-![cover](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/1a0c57f9-29e5-40a9-adbe-26751450de3a)
-
-
-![cover2](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/c22e4030-0eaf-4b26-9e3d-308ecb146a4e)
+![cover](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/d1c667d7-4098-41d8-befc-b054f9af2332)
 
