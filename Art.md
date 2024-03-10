@@ -20,7 +20,7 @@ Despite the technological limitations of the time, the game incorporates small a
 ***
 # **Sprites**
 
-Stage 1 Link
+Stage 1 Link[Sprites](https://github.com/getaudio2/Vampire-Killer-Project/tree/72c7c3d9c1f0d9303c808e750654d769fa212d9b/Sprites%206)
 
 Stage 2 Link
 
