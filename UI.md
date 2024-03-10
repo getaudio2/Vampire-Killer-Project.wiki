@@ -1,6 +1,6 @@
 
 
-# **GAME WORKFLOW**
+# **Game Workflkow**
 
 * Start
 
