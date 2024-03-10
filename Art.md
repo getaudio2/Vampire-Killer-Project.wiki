@@ -18,7 +18,7 @@ Despite the technological limitations of the time, the game incorporates small a
 ![manuals users](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/3fa94169-bc82-453a-b34b-a3b488d283d6)
 
 ***
-## **Sprites**
+# **Sprites**
 
 Stage 1 Link
 
