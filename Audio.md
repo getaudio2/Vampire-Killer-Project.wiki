@@ -7,7 +7,7 @@ Game SFX
 
 | Level | Music | Screenshot |
 | --- | --- | --- |
-| Pre-stage 1 | Prologue | image |
+| Pre-stage 1 | Prologue | ![pre-stage](https://github.com/getaudio2/Vampire-Killer-Project/assets/71824726/fd696afb-03ca-4953-88b9-d5241ac88466) |
 | Stage 1 | Vampire Killer | image |
 | Stage 2 | Starker | image |
 | Stage 3 | Wicked Child | image |
