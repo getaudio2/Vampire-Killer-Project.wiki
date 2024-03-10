@@ -2,7 +2,7 @@
 
 # **Game Workflow**
 
-* Start
+## **Start and Main Menu**
 
 Once inside the game, we encounter the initial screen of our Vampire Killer game. This screen features the following elements: the game title located at the top and center of the screen, "Vampire Killer," highlighted by red letters. Below the title, we find in white letters with a black background the copyright information: Konami 1986, indicating the developer and the release year. And finally, at the bottom of the screen, in white letters, the main instruction to start the game is presented: "Press Space Key." A clear and direct indication to begin the adventure.
 
@@ -10,7 +10,7 @@ Once inside the game, we encounter the initial screen of our Vampire Killer game
 
 
 
-* ****In Screen****
+##  ****In Screen****
 
 In scenario 0, the player is introduced along with the score, items, life (both collected and player's own), and life bars, all set at 0.
 
@@ -22,7 +22,7 @@ In scenario 0, the player is introduced along with the score, items, life (both 
 
 (Stage 16 )
 
-* **Game Complete**
+##   **Game Complete**
 
 At the end of the game, after completing the stage where we defeat the final boss, the screen turns black, and the credits start rolling, featuring the entire staff who worked on the video game, concluding with a note of appreciation.
 
@@ -32,7 +32,7 @@ At the end of the game, after completing the stage where we defeat the final bos
 ![Msx2_vampire_killers_endstory](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/26ae3bda-2c68-4668-bcca-d5643dcbcd70)
 
 
-* **Game Over**
+##   **Game Over**
 
 In the event that the two given lives are lost, a full-screen display with the words "Game Over" appears.
 
