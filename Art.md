@@ -13,7 +13,7 @@ Despite the technological limitations of the time, the game incorporates small a
 
 ![cover](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/d1c667d7-4098-41d8-befc-b054f9af2332)
 
-## Manual Users
+## User's Manual
 
 ![manuals users](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/3fa94169-bc82-453a-b34b-a3b488d283d6)
 
