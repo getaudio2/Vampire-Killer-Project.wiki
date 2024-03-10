@@ -53,14 +53,13 @@ Level 1
 
 In level 1, we encounter light colors such as white, yellow, and gray for the background. On the other hand, the stairs are outlined in black, and objects are accentuated with different colors, like blue for chests and a more yellowish tone for keys. In this level, ghosts are the enemies and are distinguished by the color pink. We also see that the stairs are arranged in a zigzag pattern, either going up or down.
 
-![Vampire Killer (Konami, 1986) (3)](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/43fdf167-9fdd-4b5b-a319-3731d78f0d61)
+![Vampire Killer (Konami, 1986) (3)](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/094a2275-6cba-4589-b1d5-b7d2d6fd2db2)
 
 
 Level 18
 
 In the final boss encounter, we encounter a theme that is markedly different from the preceding levels, both in color usage and block arrangement. The colors shift to reds and blacks, creating a darker and more dramatic ambiance. In the background, an image of Dracula stands out, capturing the player's attention and guiding it towards him before redirecting it back to the main character. The final boss is larger than the previous enemies and incorporates predominantly black and red hues.
 
-![vamp](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/1ded5f21-c0ce-4031-bb39-803877bf74c4)
-
+![vamp](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/11110091-3ada-4a05-8037-64e36941d1eb)
 
 
