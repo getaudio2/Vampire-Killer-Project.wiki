@@ -12,7 +12,7 @@ In Screen
 
 In scenario 0, the player is introduced along with the score, items, life (both collected and player's own), and life bars, all set at 0.
 
-![Msx2_vampire_killers_level0](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/b6a5a3f0-e695-4d70-a41f-40c441ff6d83)
+
 (Stage 0 )
 
 ![Msx2_vampire_killers_level16_P1](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/641e4c3a-c308-49d0-a55e-5835ab44b986)
