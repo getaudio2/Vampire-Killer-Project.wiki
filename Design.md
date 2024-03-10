@@ -6,17 +6,42 @@ Throughout the game, players confront formidable bosses, requiring strategic pro
 
 # **Analysis of each level**
 
+
+## Stage 1
+
 | **Common Enemies**          | **Difficulty Level** | **Appearance** | **Final Bosses by Stage**                                                                                               | **Items/Power-Ups**            | **Overall Difficulty**   |
 |-----------------------------|-----------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------|----------------------------------|--------------------------|
 | Ghosts                      | Low                   | Level 1         | -                                                                                                                       | -                                | Moderate                |
 | Bats                        | Low                   | Level 1         | -                                                                                                                       | -                                | Moderate                |
+
+## Stage 2
+
+| **Common Enemies**          | **Difficulty Level** | **Appearance** | **Final Bosses by Stage**                                                                                               | **Items/Power-Ups**            | **Overall Difficulty**   |
 | Skeletons                   | Moderate              | Level 2         | **Level 2:** Medusa is the final boss. Her attack patterns may include projectile launches and movements challenging the player. | -                                | Moderate                |
+
+## Stage 3
+
+| **Common Enemies**          | **Difficulty Level** | **Appearance** | **Final Bosses by Stage**                                                                                               | **Items/Power-Ups**            | **Overall Difficulty**   |
 | Medusa Heads                | Moderate              | Level 3         | -                                                                                                                       | -                                | Moderate                |
 | Werewolves                  | Moderate              | Level 3         | **Level 4:** The Werewolf is the final boss of the fourth level. This enemy is expected to be more challenging than common enemies and will require specific strategies to defeat. | -                                | Moderate                |
+
+## Stage 4
+
+| **Common Enemies**          | **Difficulty Level** | **Appearance** | **Final Bosses by Stage**                                                                                               | **Items/Power-Ups**            | **Overall Difficulty**   |
 | Zombies                     | Moderate              | Level 4         | -                                                                                                                       | -                                | Moderate                |
 | Giant Bats                  | Moderate              | Level 4         | -                                                                                                                       | -                                | Moderate                |
+
+## Stage 5
+
+| **Common Enemies**          | **Difficulty Level** | **Appearance** | **Final Bosses by Stage**                                                                                               | **Items/Power-Ups**            | **Overall Difficulty**   |
 | Birdmen                     | Moderate              | Level 5         | -                                                                                                                       | -                                | Moderate                |
 | Rat Men                     | Moderate              | Level 5         | -                                                                                                                       | -                                | Moderate                |
+
+
+## Stage 6
+
+
+| **Common Enemies**          | **Difficulty Level** | **Appearance** | **Final Bosses by Stage**                                                                                               | **Items/Power-Ups**            | **Overall Difficulty**   |
 | Fish Men                    | Moderate              | Level 6         | **Level 6:** In the sixth level, the final boss is a skeleton mounted on skulls, known as the Skull Rider. This boss may have unique attack patterns and require careful strategy from the player. | -                                | Moderate                |
 | Skull Riders                | High                  | Level 6         | -                                                                                                                       | -                                | High                   |
 
