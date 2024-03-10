@@ -20,19 +20,21 @@ Despite the technological limitations of the time, the game incorporates small a
 ***
 # **Sprites**
 
-Stage 1 Link[Sprites](https://github.com/getaudio2/Vampire-Killer-Project/tree/72c7c3d9c1f0d9303c808e750654d769fa212d9b/Sprites%206)
 
-Stage 2 Link
 
-Stage 3 Link
+Stage 1 [Link](https://github.com/getaudio2/Vampire-Killer-Project/tree/72c7c3d9c1f0d9303c808e750654d769fa212d9b/Sprites%206/Stage%201)
 
-Stage 4 Link
+Stage 2 [Link](https://github.com/getaudio2/Vampire-Killer-Project/tree/72c7c3d9c1f0d9303c808e750654d769fa212d9b/Sprites%206/Stage%202)
 
-Stage 5 Link
+Stage 3 [Link](https://github.com/getaudio2/Vampire-Killer-Project/tree/72c7c3d9c1f0d9303c808e750654d769fa212d9b/Sprites%206/Stage%203)
 
-Stage 6 Link
+Stage 4 [Link](https://github.com/getaudio2/Vampire-Killer-Project/tree/72c7c3d9c1f0d9303c808e750654d769fa212d9b/Sprites%206/Stage%204)
 
-Stage 7 Link
+Stage 5 [Link](https://github.com/getaudio2/Vampire-Killer-Project/tree/72c7c3d9c1f0d9303c808e750654d769fa212d9b/Sprites%206/Stage%205)
+
+Stage 6 [Link](https://github.com/getaudio2/Vampire-Killer-Project/tree/72c7c3d9c1f0d9303c808e750654d769fa212d9b/Sprites%206/Stage%206)
+
+Stage 7 [Link](https://github.com/getaudio2/Vampire-Killer-Project/tree/72c7c3d9c1f0d9303c808e750654d769fa212d9b/Sprites%206/Stage%207)
 
 ***
 
@@ -44,16 +46,21 @@ Level 0
 
 In level 0, the character finds themselves in an outdoor environment where dark green tones dominate, representing the forest and trees in the background. The ground is distinguished by a black color, while just above it, we discern the earth with a brownish-yellow hue and grass in green. Behind the character, details like braziers and statues can be seen, and at the end of the level, we encounter the castle door.
 
+![stage0](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/d9b06f14-a7f3-446b-8641-0f298e16fe20)
+
 
 Level 1
 
 In level 1, we encounter light colors such as white, yellow, and gray for the background. On the other hand, the stairs are outlined in black, and objects are accentuated with different colors, like blue for chests and a more yellowish tone for keys. In this level, ghosts are the enemies and are distinguished by the color pink. We also see that the stairs are arranged in a zigzag pattern, either going up or down.
+
+![Vampire Killer (Konami, 1986) (3)](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/43fdf167-9fdd-4b5b-a319-3731d78f0d61)
 
 
 Level 18
 
 In the final boss encounter, we encounter a theme that is markedly different from the preceding levels, both in color usage and block arrangement. The colors shift to reds and blacks, creating a darker and more dramatic ambiance. In the background, an image of Dracula stands out, capturing the player's attention and guiding it towards him before redirecting it back to the main character. The final boss is larger than the previous enemies and incorporates predominantly black and red hues.
 
+![vamp](https://github.com/getaudio2/Vampire-Killer-Project/assets/160216050/1ded5f21-c0ce-4031-bb39-803877bf74c4)
 
 
 
